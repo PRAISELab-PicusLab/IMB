@@ -84,6 +84,35 @@ The **IMB-QA** dataset was organized into major categories using **unsupervised 
 
 We welcome contributions to improve the dataset! To contribute, simply open a pull request or report issues on our [issue tracker](https://github.com/PRAISELab-PicusLab/IMB/issues). We look forward to your improvements!
 
+### 🖋️ **Citation**
+
+Please cite this work as follows:
+
+```bibtex
+@inproceedings{DBLP:conf/clic-it/RomanoRBPM25,
+  author       = {Antonio Romano and
+                  Giuseppe Riccio and
+                  Mariano Barone and
+                  Marco Postiglione and
+                  Vincenzo Moscato},
+  editor       = {Cristina Bosco and
+                  Elisabetta Jezek and
+                  Marco Polignano and
+                  Manuela Sanguinetti},
+  title        = {{IMB:} An Italian Medical Benchmark for Question Answering},
+  booktitle    = {Proceedings of the Eleventh Italian Conference on Computational Linguistics
+                  (CLiC-it 2025), Cagliari, Italy, September 24-26, 2025},
+  series       = {{CEUR} Workshop Proceedings},
+  volume       = {4112},
+  publisher    = {CEUR-WS.org},
+  year         = {2025},
+  url          = {https://ceur-ws.org/Vol-4112/92\_main\_long.pdf},
+  timestamp    = {Tue, 27 Jan 2026 17:17:18 +0100},
+  biburl       = {https://dblp.org/rec/conf/clic-it/RomanoRBPM25.bib},
+  bibsource    = {dblp computer science bibliography, https://dblp.org}
+}
+```
+
 ### 🌐 Notes
 
 - **Data Cleaning & Anonymization**: Preprocessing steps have been applied to ensure privacy and data integrity while keeping the content relevant for medical applications.
