@@ -5,6 +5,8 @@
         src="https://img.shields.io/badge/HuggingFace-IMB-grey?style=for-the-badge&logo=huggingface&logoSize=auto&color=gold"/></a>
     <a href="LICENSE" target="_blank"><img alt="License"
         src="https://img.shields.io/badge/license-cc_by_nc_4.0-gray?style=for-the-badge&logo=creativecommons&logoColor=white&logoSize=auto&color=green"/></a>
+    <a href="https://aclanthology.org/2025.clicit-1.93/" target="_blank"><img alt="ACL Anthology"
+        src="https://img.shields.io/badge/ACL_Anthology-2025.clicit--1.93-B31B1B?style=for-the-badge&logo=readthedocs&logoColor=white&logoSize=auto"/></a>
 </div>
 <hr>
 
@@ -89,27 +91,25 @@ We welcome contributions to improve the dataset! To contribute, simply open a pu
 Please cite this work as follows:
 
 ```bibtex
-@inproceedings{DBLP:conf/clic-it/RomanoRBPM25,
-  author       = {Antonio Romano and
-                  Giuseppe Riccio and
-                  Mariano Barone and
-                  Marco Postiglione and
-                  Vincenzo Moscato},
-  editor       = {Cristina Bosco and
-                  Elisabetta Jezek and
-                  Marco Polignano and
-                  Manuela Sanguinetti},
-  title        = {{IMB:} An Italian Medical Benchmark for Question Answering},
-  booktitle    = {Proceedings of the Eleventh Italian Conference on Computational Linguistics
-                  (CLiC-it 2025), Cagliari, Italy, September 24-26, 2025},
-  series       = {{CEUR} Workshop Proceedings},
-  volume       = {4112},
-  publisher    = {CEUR-WS.org},
-  year         = {2025},
-  url          = {https://ceur-ws.org/Vol-4112/92\_main\_long.pdf},
-  timestamp    = {Tue, 27 Jan 2026 17:17:18 +0100},
-  biburl       = {https://dblp.org/rec/conf/clic-it/RomanoRBPM25.bib},
-  bibsource    = {dblp computer science bibliography, https://dblp.org}
+@inproceedings{romano-etal-2025-imb,
+    title = "{IMB}: An {I}talian Medical Benchmark for Question Answering",
+    author = "Romano, Antonio  and
+      Riccio, Giuseppe  and
+      Barone, Mariano  and
+      Postiglione, Marco  and
+      Moscato, Vincenzo",
+    editor = "Bosco, Cristina  and
+      Jezek, Elisabetta  and
+      Polignano, Marco  and
+      Sanguinetti, Manuela",
+    booktitle = "Proceedings of the Eleventh {I}talian Conference on Computational Linguistics ({CL}i{C}-it 2025)",
+    month = sep,
+    year = "2025",
+    address = "Cagliari, Italy",
+    publisher = "CEUR Workshop Proceedings",
+    url = "https://aclanthology.org/2025.clicit-1.93/",
+    pages = "995--1006",
+    ISBN = "979-12-243-0587-3"
 }
 ```
 
@@ -126,7 +126,6 @@ This work is licensed under a
 [Creative Commons Attribution-NonCommercial-NoDerivs 4.0 International License][cc-by-nc-nd].
 
 [![CC BY-NC-ND 4.0][cc-by-nc-nd-image]][cc-by-nc-nd]
-
 [cc-by-nc-nd]: http://creativecommons.org/licenses/by-nc-nd/4.0/
 [cc-by-nc-nd-image]: https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png
 [cc-by-nc-nd-shield]: https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg
